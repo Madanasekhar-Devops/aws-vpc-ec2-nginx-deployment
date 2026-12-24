@@ -1,3 +1,4 @@
+<img width="943" height="463" alt="image" src="https://github.com/user-attachments/assets/cd9989c4-e4f2-4340-84e1-787c7cc81d8c" />
 # AWS Custom VPC & EC2 Nginx Web Server Deployment
 
 This project demonstrates how to build a custom network architecture in AWS using Amazon VPC and deploy an Nginx web server on an Amazon Linux 2023 EC2 instance.
@@ -20,3 +21,5 @@ This project demonstrates how to build a custom network architecture in AWS usin
 
 ## Verification
 Accessed the public IP (http://<EC2-PUBLIC-IP>) in a web browser to confirm the Nginx welcome/custom page loaded successfully.
+## Output Screenshot
+![Nginx Output](Screenshot%202026-12-25%20004312.png)
